@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suhit Dhungana | Data science portfolio</title>
+  <meta name="description" content="Portfolio of Suhit Dhungana, a Howard University data science student. Projects use public health data to study how place and hardship show up in health.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="wordmark" href="#top">Suhit Dhungana</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-gh" href="https://github.com/buck-afk/math014-final-project">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Home -->
+    <section class="wrap hero" id="top">
+      <div class="hero-text">
+        <h1>Suhit Dhungana</h1>
+        <p class="lede">I use data to ask how place and hardship show up in people’s health.</p>
+        <p>I’m a data science student at Howard University. My final project for MATH 014 maps chronic disease across more than 2,900 U.S. counties.</p>
+        <p class="actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn" href="https://github.com/buck-afk/math014-final-project">Open my GitHub repository</a>
+        </p>
+      </div>
+
+      <figure class="hero-fig">
+        <img src="county-diabetes-map.jpg" width="835" height="505"
+             alt="Map of U.S. counties colored by age-adjusted diabetes prevalence. The darkest counties cluster in the Deep South, along the Texas–Mexico border, and in parts of South Dakota. Kentucky and Pennsylvania are blank.">
+        <div class="scale" role="img" aria-label="Color scale from 7.6 percent or less (pale yellow) to 17.4 percent or more (deep red)">
+          <span>7.6% or less</span>
+          <span class="ramp" aria-hidden="true"></span>
+          <span>17.4% or more</span>
+        </div>
+        <figcaption>Age-adjusted diabetes prevalence in each U.S. county, from my final project. Kentucky and Pennsylvania are blank because the CDC release has no diabetes estimates for them.</figcaption>
+      </figure>
+    </section>
+
+    <!-- About -->
+    <section class="wrap block" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About me</h2>
+      <div class="block-body">
+        <p>I’m a student at Howard University learning data science in MATH 014, Introduction to Data Science (Honors). I like questions where data meets place: who lives with food insecurity, who has health insurance, and how those conditions line up with chronic disease.</p>
+        <p>My final project explores these questions with county-level health estimates from the CDC. I clean the data, check what it can and can’t support, and explain what I find in plain language.</p>
+        <dl class="facts">
+          <div><dt>School</dt><dd>Howard University</dd></div>
+          <div><dt>Course</dt><dd>MATH 014, Introduction to Data Science (Honors), Fall 2026</dd></div>
+          <div><dt>Field of study</dt><dd>Computer Science</dd></div>
+          <div><dt>Interests</dt><dd>Public health data, social needs and health, data visualization</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Technical skills -->
+    <section class="wrap block" id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Technical skills</h2>
+      <div class="block-body">
+        <p>These are the tools and methods I have used in my coursework so far.</p>
+        <dl class="facts">
+          <div><dt>Programming</dt><dd>Python</dd></div>
+          <div><dt>Data analysis</dt><dd>pandas, NumPy, data cleaning, handling missing values, exploratory data analysis, correlation analysis, group comparisons</dd></div>
+          <div><dt>Visualization</dt><dd>Matplotlib, Seaborn, Plotly (interactive charts with hover details)</dd></div>
+          <div><dt>Tools</dt><dd>Jupyter Notebook, Git and GitHub</dd></div>
+          <div><dt>Communication</dt><dd>Written reports, explaining charts and findings in plain language</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="wrap block block-wide" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <div class="block-body projects">
+
+        <article class="project" id="final-project" aria-labelledby="final-h">
+          <div class="project-text">
+            <h3 id="final-h">Health is Local: How Hardship, Habits, and Geography affect the Chronic Diseases Across the U.S. Counties</h3>
+            <p class="kicker">MATH 014 final project</p>
+            <p>This project asks how adult chronic disease varies across U.S. counties and how much of that variation tracks health behaviors versus social hardship. I cleaned the CDC’s county-level PLACES file (229,298 rows) into a table of 2,956 counties. Then I compared obesity by region and state, looked at what diabetes is most associated with, and measured the health gap between counties with the most and least food insecurity. The notebook has 10 visualizations, including two interactive Plotly charts, and a written report explains the method and its limits.</p>
+            <dl class="facts">
+              <div><dt>Dataset</dt><dd><a href="https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb/about_data">PLACES: Local Data for Better Health, County Data, 2025 release</a> from the CDC (accessed November 23, 2026)</dd></div>
+              <div><dt>Tools</dt><dd>Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter Notebook</dd></div>
+              <div>
+                <dt>Key findings</dt>
+                <dd>
+                  <ul>
+                    <li>Diabetes is most strongly associated with food insecurity (r = 0.94), ahead of physical inactivity (0.85) and obesity (0.67).</li>
+                    <li>Counties with the most food insecurity have 1.85 times the uninsured rate and 1.64 times the diabetes rate of those with the least, but depression is nearly unchanged (1.02 times).</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+            <p class="actions">
+              <a class="btn btn-primary" href="https://github.com/buck-afk/math014-final-project">View the project on GitHub</a>
+              <a class="btn" href="https://github.com/buck-afk/math014-final-project/blob/main/Suhit_Dhungana_final_project_report.pdf">Read the report (PDF)</a>
+              <a class="btn" href="https://github.com/buck-afk/math014-final-project/blob/main/Suhit_Dhungana_final_project.ipynb">Open the notebook</a>
+            </p>
+          </div>
+          <figure class="project-fig">
+            <button class="zoom" type="button" aria-label="Enlarge figure: food insecurity versus diabetes">
+              <img src="food-insecurity-vs-diabetes.png" width="1100" height="789"
+                   alt="Scatter plot of food insecurity against diabetes prevalence for 2,299 U.S. counties. Points rise steadily along a regression line (Pearson r = 0.94).">
+            </button>
+            <figcaption>Counties with more food insecurity tend to have more diabetes (Pearson r = 0.94, 2,299 counties).</figcaption>
+          </figure>
+        </article>
+
+        <article class="project" id="project-2" aria-labelledby="p2-h">
+          <div class="project-text">
+            <h3 id="p2-h">Crime, Poverty, and Unemployment Across U.S. States</h3>
+            <p class="kicker">MATH 014 Project 2</p>
+            <p>This project asks how crime in the United States relates to unemployment, poverty, and income. I started with a Kaggle dataset of 196,532 monthly state-level crime records from 1979 to 2024 and cleaned it, including missing crime rates where no population was reported. I then built three focused subsets: the DMV area (Maryland, Virginia, and D.C.), the COVID-19 years 2020 to 2023, and the 14 states with a poverty rate above 18%. Six visualizations compare crime types, track crime rates over time, and test how crime lines up with economic indicators.</p>
+            <dl class="facts">
+              <div><dt>Dataset</dt><dd><a href="https://www.kaggle.com/datasets/artyomkouznetsov/us-state-crime-labor-and-socioeconomic">United States Crime Statistics (U.S. state crime, labor, and socioeconomic data)</a> on Kaggle (accessed October 30, 2026)</dd></div>
+              <div><dt>Tools</dt><dd>Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook</dd></div>
+              <div>
+                <dt>Key findings</dt>
+                <dd>
+                  <ul>
+                    <li>D.C. has the highest crime rate of the DMV area in every year from 1979 to 2024, even though Maryland and Virginia record more incidents.</li>
+                    <li>Burglary is the only crime with a clear economic pattern: it rises with poverty (r = 0.40) and falls with income (r = −0.58).</li>
+                    <li>Violent and property crime rates move together in high-poverty states (r = 0.76), and D.C. is a clear outlier.</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+            <p class="actions">
+              <a class="btn btn-primary" href="https://github.com/buck-afk/math014-project2-crime-data">View the project on GitHub</a>
+            </p>
+          </div>
+          <figure class="project-fig">
+            <button class="zoom" type="button" aria-label="Enlarge figure: DMV area total crime rate, 1979 to 2024">
+              <img src="dmv-crime-rate-over-time.png" width="1089" height="590"
+                   alt="Line chart of annual crime incidents per 100,000 residents in D.C., Maryland, and Virginia from 1979 to 2024. D.C. is highest every year, peaking near 12,000 in the mid-1990s. All three decline afterward.">
+            </button>
+            <figcaption>Total crime rate in the DMV area, 1979 to 2024. D.C. is highest in every year.</figcaption>
+          </figure>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="wrap block" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <div class="block-body">
+        <p>The quickest way to reach me is by email. You can also see all of my project files on GitHub.</p>
+        <dl class="facts">
+          <div>
+            <dt>Email</dt>
+            <dd>
+              <a href="mailto:suhit.dhungana@bison.howard.edu">suhit.dhungana@bison.howard.edu</a>
+              <button class="copy" type="button" data-copy="suhit.dhungana@bison.howard.edu">Copy email address</button>
+              <span class="copy-status" role="status" aria-live="polite"></span>
+            </dd>
+          </div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/buck-afk">github.com/buck-afk</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Suhit Dhungana. Built for MATH 014 at Howard University.</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Enlarged figure">
+    <form method="dialog"><button class="btn lb-close" aria-label="Close enlarged figure">Close</button></form>
+    <img alt="">
+    <p class="lb-caption"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
